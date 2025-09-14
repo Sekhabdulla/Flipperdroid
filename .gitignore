@@ -1,0 +1,17 @@
+# Gradle
+/.gradle/
+/build/
+/**/build/
+/local.properties
+
+# Android Studio
+/.idea/
+/*.iml
+
+# Binaries
+*.apk
+*.ap_
+*.keystore
+
+# Misc
+.DS_Store
